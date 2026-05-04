@@ -1,7 +1,7 @@
 # i
 ---
 
-### 📂 SYSTEM_MANIFEST
+### SYSTEM_MANIFEST
 
 I am i . A systems programmer focused on the intersection of aesthetic precision and low-level performance. I build tools with minimal dependencies and maximal control.
 
