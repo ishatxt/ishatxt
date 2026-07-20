@@ -21,21 +21,3 @@ I am i . A systems programmer focused on the intersection of aesthetic precision
 | **System_Portfolio**| High-Contrast Editorial Experience | `HTML / CSS / JS` | `ONLINE` |
 
 ---
-
-###  TECHNICAL_ARSENAL
-
-```rust
-impl Developer for i {
-    fn capabilities() -> Vec<&'static str> {
-        vec![
-            "Systems Programming (C++, Rust)",
-            "Reverse Engineering / Modding",
-            "Minimalist UI Architecture",
-            "Memory-Safe Implementation"
-        ]
-    }
-
-    fn environment() -> &'static str {
-        "Linux // Terminal-Native"
-    }
-}
