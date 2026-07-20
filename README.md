@@ -5,7 +5,7 @@
 
 - I’m currently learning **Game modding and pentesting**
 
-- All of my projects are available at [ishatxt.github.io](ishatxt.github.io)
+- All of my projects are available at [ishatxt.github.io](https://ishatxt.github.io/)
 
 - How to reach me **isha.iplus@gmail.com**
 
