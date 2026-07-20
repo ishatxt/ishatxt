@@ -10,14 +10,3 @@ I am i . A systems programmer focused on the intersection of aesthetic precision
 *   **Philosophy:** Stripping away the bloat until only the core remains.
 
 ---
-
-### CORE_REPOS [STABLE]
-
-| Project | Designation | Tech Stack | Status |
-| :--- | :--- | :--- | :--- |
-| **i++** | Minimalist Terminal Text Editor | `C++` | `OPERATIONAL` |
-| **Snowy Engine** | 2D Procedural Pixel-Art Engine | `JS / Canvas` | `STABLE` |
-| **Redacted_ESP** | Reverse Engineering & Memory Hooks | `C++ / C#` | `CLASSIFIED` |
-| **System_Portfolio**| High-Contrast Editorial Experience | `HTML / CSS / JS` | `ONLINE` |
-
----
