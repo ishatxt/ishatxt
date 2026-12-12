@@ -1,7 +1,7 @@
 <h1 align="center">Hi , I'm ishatxt</h1>
 <h3 align="center">A passionate frontend developer from UAE</h3>
 
-- I’m currently working on **Chess game**
+- I’m currently working on **Avadra-ascii game**
 
 - I’m currently learning **Game modding and pentesting**
 
