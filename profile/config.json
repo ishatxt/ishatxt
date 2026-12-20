@@ -1,0 +1,45 @@
+{
+  "username": "ishatxt",
+  "name": "iplus",
+  "role": "game development, reverse engineering, AI engineer",
+  "location": "UAE",
+  "photo": "profile/photo.jpg",
+  "photoCrop": { "left": 82, "top": 212, "width": 206, "height": 206 },
+  "about": [
+    { "message": "Ascii game", "date": "" },
+    { "message": "Ai stock market prediction tool", "date": "" },
+    { "message": "ichess coach - chess analysis", "date": "" },
+    { "message": "2024", "date": "" }
+  ],
+  "stack": [
+    "C",
+    "C++",
+    "C#",
+    "Rust",
+    "Python",
+    "JavaScript",
+    "TypeScript",
+    "Node.js",
+    "Git",
+    "GitHub",
+    "Linux",
+    "Bash",
+    "Docker",
+    "Godot Engine",
+    "TensorFlow",
+    "Unreal Engine"
+  ],
+  "projects": [
+    "https://github.com/ishatxt/ascii",
+    "https://github.com/ishatxt/elementa",
+    "https://github.com/ishatxt/ichess-coach",
+    "https://github.com/ishatxt/icrypt-cpp"
+  ],
+  "mainLanguages": ["C++", "Rust", "C#", "C"],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/ishatxt/", "icon": "github" },
+    { "label": "Instagram", "url": "https://www.instagram.com/ishatxt", "icon": "instagram" },
+    { "label": "Email", "url": "mailto:isha.iplus@gmail.com", "icon": "email" },
+    { "label": "Portfolio", "url": "https://ishatxt.github.io/", "icon": "globe" }
+  ]
+}
