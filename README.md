@@ -28,12 +28,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-  <img alt="GitHub stats: 527 commits, 24 pull requests, 1 issues, 13 stars, 28 repositories" src="profile/cards/stats-light.svg" width="49%">
+  <img alt="GitHub stats: 548 commits, 24 pull requests, 1 issues, 13 stars, 28 repositories" src="profile/cards/stats-light.svg" width="49%">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
-  <img alt="Languages: JavaScript 80%, Rust 8%, HTML 7%, CSS 3%, TypeScript 1%, Python 1%" src="profile/cards/languages-light.svg" width="49%">
+  <img alt="Languages: JavaScript 77%, HTML 9%, Rust 9%, CSS 2%, TypeScript 1%, Python 1%, Other 1%" src="profile/cards/languages-light.svg" width="49%">
 </picture>
 </p>
 
@@ -41,7 +41,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-  <img alt="Contribution graph: 3212 contributions, current streak 16 days, longest streak 207 days" src="profile/cards/streak-light.svg" width="100%">
+  <img alt="Contribution graph: 3216 contributions, current streak 17 days, longest streak 205 days" src="profile/cards/streak-light.svg" width="100%">
 </picture>
 </p>
 
