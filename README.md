@@ -41,7 +41,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-  <img alt="Contribution graph: 3195 contributions, current streak 18 days, longest streak 205 days" src="profile/cards/streak-light.svg" width="100%">
+  <img alt="Contribution graph: 3182 contributions, current streak 18 days, longest streak 204 days" src="profile/cards/streak-light.svg" width="100%">
 </picture>
 </p>
 
