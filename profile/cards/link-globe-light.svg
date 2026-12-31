@@ -15,6 +15,6 @@ text{font-family:'JBM','DejaVu Sans Mono',monospace}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style><clipPath id="cardClip"><rect width="320" height="104" rx="18"/></clipPath></defs>
 <rect width="320" height="104" fill="#FBF3EC"/>
-<g clip-path="url(#cardClip)"><g class="f" style="--d:.29s"><rect x="24" y="28" width="48" height="48" rx="12" fill="#F1E2DD"/><g transform="translate(34 38) scale(1.17)" fill="none" stroke="#1E0B0C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></g><text x="88" y="47" font-size="16.5" fill="#1E0B0C" font-weight="700">Portfolio</text><text x="88" y="68" font-size="10.5" fill="#7A5E5A">ishatxt.github.io</text></g></g>
-<rect x=".75" y=".75" width="318.5" height="102.5" rx="17.25" fill="none" stroke="#EAD3CC" stroke-width="1.5"/>
+<g clip-path="url(#cardClip)"><g class="f" style="--d:.29s"><rect x="24" y="28" width="48" height="48" rx="12" fill="#F5F5F5"/><g transform="translate(34 38) scale(1.17)" fill="none" stroke="#1A1A1A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></g><text x="88" y="47" font-size="16.5" fill="#1A1A1A" font-weight="700">Portfolio</text><text x="88" y="68" font-size="10.5" fill="#6B6B6B">ishatxt.github.io</text></g></g>
+<rect x=".75" y=".75" width="318.5" height="102.5" rx="17.25" fill="none" stroke="#E0E0E0" stroke-width="1.5"/>
 </svg>

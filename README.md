@@ -28,12 +28,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-  <img alt="GitHub stats: 572 commits, 24 pull requests, 1 issues, 13 stars, 28 repositories" src="profile/cards/stats-light.svg" width="49%">
+  <img alt="GitHub stats (sample data): 1284 commits, 36 pull requests, 14 issues, 58 stars, 21 repositories" src="profile/cards/stats-light.svg" width="49%">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
-  <img alt="Languages: JavaScript 75%, Rust 11%, HTML 9%, CSS 2%, TypeScript 1%, Python 1%, Other 1%" src="profile/cards/languages-light.svg" width="49%">
+  <img alt="Languages (sample data): C++ 38%, Rust 24%, C# 17%, C 14%, Other 7%" src="profile/cards/languages-light.svg" width="49%">
 </picture>
 </p>
 
@@ -41,7 +41,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-  <img alt="Contribution graph: 3196 contributions, current streak 20 days, longest streak 203 days" src="profile/cards/streak-light.svg" width="100%">
+  <img alt="Contribution graph (sample data): 443 contributions, current streak 5 days, longest streak 28 days" src="profile/cards/streak-light.svg" width="100%">
 </picture>
 </p>
 
@@ -54,28 +54,28 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/ishatxt/ascii"><picture>
+<a href="https://github.com/ishatxt/wire"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-ascii-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-ascii-light.svg">
-  <img alt="ascii: Working" src="profile/cards/project-ascii-light.svg" width="49%">
+  <img alt="ascii (sample data): Ascii game: a small world that runs in the terminal." src="profile/cards/project-ascii-light.svg" width="49%">
 </picture></a>
 <a href="https://github.com/ishatxt/elementa"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-elementa-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-elementa-light.svg">
-  <img alt="elementa: A searchable scientific reference library of 200+ equations, laws, identities, and formulas across mathematics, physics, chemistry, biology, engineering, and astronomy. Understand the equations that explain our world." src="profile/cards/project-elementa-light.svg" width="49%">
+  <img alt="elementa (sample data): Searchable scientific reference library of equations, laws and formulas." src="profile/cards/project-elementa-light.svg" width="49%">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/ishatxt/ichess-coach"><picture>
+<a href="https://github.com/ishatxt/graphite"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-ichess-coach-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-ichess-coach-light.svg">
-  <img alt="ichess-coach: iChess - Live chess game review and coach" src="profile/cards/project-ichess-coach-light.svg" width="49%">
+  <img alt="ichess-coach (sample data): Live chess game review and coach." src="profile/cards/project-ichess-coach-light.svg" width="49%">
 </picture></a>
-<a href="https://github.com/ishatxt/icrypt-cpp"><picture>
+<a href="https://github.com/ishatxt/ipp"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-icrypt-cpp-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-icrypt-cpp-light.svg">
-  <img alt="icrypt-cpp: C++ edition " src="profile/cards/project-icrypt-cpp-light.svg" width="49%">
+  <img alt="icrypt-cpp (sample data): Cryptography toolkit written in C++." src="profile/cards/project-icrypt-cpp-light.svg" width="49%">
 </picture></a>
 </p>
 

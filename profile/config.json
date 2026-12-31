@@ -30,10 +30,10 @@
     "Unreal Engine"
   ],
   "projects": [
-    "https://github.com/ishatxt/ascii",
+    "https://github.com/ishatxt/wire",
     "https://github.com/ishatxt/elementa",
-    "https://github.com/ishatxt/ichess-coach",
-    "https://github.com/ishatxt/icrypt-cpp"
+    "https://github.com/ishatxt/graphite",
+    "https://github.com/ishatxt/ipp"
   ],
   "mainLanguages": ["C++", "Rust", "C#", "C"],
   "links": [

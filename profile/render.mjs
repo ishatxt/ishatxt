@@ -16,34 +16,34 @@ const CARDS_DIR = path.join(HERE, 'cards');
 
 const DUR = 12; // seconds per loop: build, hold, clear
 
-// ---------------------------------------------------------------- palettes
+// ---------------------------------------------------------------- palettes (monochrome)
 const PAL = {
   light: {
     card: '#FBF3EC',
-    border: '#EAD3CC',
-    text: '#1E0B0C',
-    muted: '#7A5E5A',
-    sq: ['#F1E2DD', '#F7C6BF', '#F08A80', '#E1141A', '#9A0B10'],
-    accent: '#E1141A',
-    accent2: '#9A0B10',
-    block: '#E1141A',
-    blockTop: '#9A0B10',
-    photo: ['#FBE9E5', '#F7C6BF', '#F08A80', '#E5524C', '#E1141A', '#B80F15', '#7C080D'],
+    border: '#E0E0E0',
+    text: '#1A1A1A',
+    muted: '#6B6B6B',
+    sq: ['#F5F5F5', '#DDDDDD', '#BBBBBB', '#888888', '#555555'],
+    accent: '#333333',
+    accent2: '#555555',
+    block: '#333333',
+    blockTop: '#555555',
+    photo: ['#F5F5F5', '#DDDDDD', '#BBBBBB', '#999999', '#777777', '#555555', '#333333'],
     sweep: '#FFFFFF',
     sweepOp: 0.6
   },
   dark: {
     card: '#140A0B',
-    border: '#2E1A1C',
-    text: '#FBF3EC',
-    muted: '#A98F8B',
-    sq: ['#24100F', '#5A0D12', '#9A1218', '#E1141A', '#FF5A5E'],
-    accent: '#FF5A5E',
-    accent2: '#E1141A',
-    block: '#9A1218',
-    blockTop: '#FF5A5E',
-    photo: ['#7C080D', '#B80F15', '#E1141A', '#E5524C', '#F08A80', '#F7C6BF', '#FBE9E5'],
-    sweep: '#FFE1DE',
+    border: '#2A2A2A',
+    text: '#F5F5F5',
+    muted: '#999999',
+    sq: ['#1A1A1A', '#444444', '#666666', '#AAAAAA', '#DDDDDD'],
+    accent: '#DDDDDD',
+    accent2: '#AAAAAA',
+    block: '#666666',
+    blockTop: '#DDDDDD',
+    photo: ['#1A1A1A', '#333333', '#555555', '#777777', '#999999', '#BBBBBB', '#DDDDDD'],
+    sweep: '#FFFFFF',
     sweepOp: 0.5
   }
 };
